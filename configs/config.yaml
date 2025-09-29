@@ -1,0 +1,17 @@
+model:
+  vad: silero_vad
+  asr: openai/whisper-large-v3
+  LLM: ???
+  max_workers: 10
+  device: cuda:0
+
+data:
+  video_path: ???
+  audio_path: /home/muyun/VScode/project/ASR/data/audio/cut.wav
+  sample_rate: 16000
+
+output:
+  ass_dir: /home/muyun/VScode/project/ASR/data/subtitles
+  output_dir: /home/muyun/VScode/project/ASR/data
+
+
